@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Timer</title>
+    <link rel="shortcut icon" href="twemoji_alarm-clock.png" type="image/png">
+    <script src="https://code.iconify.design/iconify-icon/1.0.8/iconify-icon.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h2 class="title">Timer</h2>
+        <div class="start__timer">
+            <section class="section">
+                <input type="text" maxlength="2" id="h" placeholder="00">
+                <input type="text" maxlength="2" id="min" placeholder="00">
+                <input type="text" maxlength="2" id="sec" placeholder="00">
+            </section>
+            <button class="" onclick="start__timer()">Start</button>
+        </div>
+        <div class="manage__timer">
+            <section class="section">
+                <button class="stop" onclick="stop__timer()">Stop</button>
+                <button class="continue" style="display: none;" onclick="continue__timer()">Continue</button>
+                <button class="" onclick="back__timer()">Back</button>
+            </section>
+            <div class="counter__timer">
+                <div class="circle">
+                    <div class="inner">
+                        <span id="time" class="time">00:00:00</span>
+                    </div>
+                </div>
+            </div>
+            <span class="timing">00:00:00</span>
+        </div>
+        <div class="result__timer">
+            <button class="" onclick="back__timer()">Back</button>
+            <iconify-icon icon="noto-v1:alarm-clock"></iconify-icon>
+            <span class="time__false">-00:00:00</span>
+            <audio id="audio">
+                <source src="mixkit-digital-clock-digital-alarm-buzzer-992.wav" type="audio/wav">
+            </audio>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
